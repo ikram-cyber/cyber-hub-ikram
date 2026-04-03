@@ -3,37 +3,68 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CYBER HUB | ikram-cyber</title>
+    <title>IKRAM CYBER | Official Hub</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap');
-        body { background-color: #050505; color: #f1f5f9; font-family: 'JetBrains Mono', monospace; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; margin: 0; }
-        .main-card { background: #0a0a0a; border: 1px solid #10b98133; border-radius: 35px; padding: 45px 30px; width: 90%; max-width: 380px; text-align: center; box-shadow: 0 0 60px rgba(0,0,0,0.9); }
-        .glow-text { color: #10b981; text-shadow: 0 0 15px rgba(16, 185, 129, 0.4); letter-spacing: 5px; }
-        .btn-link { display: flex; align-items: center; background: #111; border: 1px solid #222; border-radius: 18px; padding: 18px 22px; margin-bottom: 12px; text-decoration: none; color: #888; transition: 0.3s; font-weight: bold; }
-        .btn-link:hover { border-color: #10b981; color: #fff; transform: translateY(-3px); box-shadow: 0 8px 20px rgba(16, 185, 129, 0.15); }
-        .btn-link i { margin-right: 18px; color: #10b981; font-size: 1.3rem; width: 25px; text-align: center; }
-        .copyright { margin-top: 50px; font-size: 10px; color: #333; letter-spacing: 5px; font-weight: 800; text-transform: uppercase; }
+        @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;800&display=swap');
+        body { background: #000; color: #fff; font-family: 'JetBrains Mono', monospace; overflow-x: hidden; }
+        .cyber-card { background: rgba(10, 10, 10, 0.8); border: 1px solid #10b981; border-radius: 20px; box-shadow: 0 0 20px rgba(16, 185, 129, 0.2); }
+        .btn-cyber { background: #111; border: 1px solid #333; padding: 15px; border-radius: 12px; display: flex; align-items: center; transition: 0.3s; margin-bottom: 12px; position: relative; overflow: hidden; }
+        .btn-cyber:hover { border-color: #10b981; transform: translateX(10px); background: rgba(16, 185, 129, 0.05); }
+        .btn-cyber i { color: #10b981; width: 30px; font-size: 1.2rem; }
+        .glow-text { text-shadow: 0 0 10px #10b981; }
+        .badge { background: #10b981; color: #000; font-size: 10px; font-weight: 800; padding: 2px 8px; border-radius: 5px; position: absolute; right: 15px; top: 15px; }
     </style>
 </head>
-<body>
-    <div class="main-card">
-        <div class="mb-10 text-center">
-            <div class="w-20 h-20 bg-emerald-500/10 rounded-3xl mx-auto mb-6 flex items-center justify-center border border-emerald-500/20">
-                <i class="fas fa-terminal text-3xl text-emerald-500"></i>
+<body class="min-h-screen flex items-center justify-center p-6">
+
+    <div class="max-w-md w-full cyber-card p-10 relative">
+        <div class="text-center mb-12">
+            <div class="w-24 h-24 rounded-full border-2 border-emerald-500 mx-auto mb-4 flex items-center justify-center bg-emerald-500/10 shadow-[0_0_30px_rgba(16,185,129,0.4)]">
+                <i class="fas fa-user-secret text-4xl text-emerald-500"></i>
             </div>
-            <h1 class="text-2xl font-bold glow-text uppercase">CYBER HUB</h1>
-            <p class="text-[9px] text-gray-600 mt-3 tracking-[0.4em] font-bold">STATION: IKRAM-CYBER</p>
+            <h1 class="text-2xl font-black glow-text italic tracking-tighter">IKRAM CYBER</h1>
+            <p class="text-[10px] text-emerald-500/60 uppercase tracking-[0.5em] mt-2">Digital Architect & Developer</p>
         </div>
-        <div class="space-y-3">
-            <a href="https://aplikasi-sunnah-ku.web.app" target="_blank" class="btn-link"><i class="fas fa-kaaba"></i><span>JENDELA ISLAM</span></a>
-            <a href="https://github.com/ikram-cyber" target="_blank" class="btn-link"><i class="fab fa-github"></i><span>MY PROJECT</span></a>
-            <a href="https://instagram.com/ikramabdurrohman" target="_blank" class="btn-link"><i class="fab fa-instagram"></i><span>INSTAGRAM</span></a>
+
+        <div class="space-y-2">
+            <p class="text-[9px] font-bold text-gray-600 uppercase mb-4 tracking-widest ml-2 italic">Main Project</p>
             
-            <a href="https://wa.me/6282123436383" target="_blank" class="btn-link"><i class="fab fa-whatsapp"></i><span>WHATSAPP</span></a>
+            <a href="https://cyber-link-4d61c.web.app" target="_blank" class="btn-cyber">
+                <span class="badge italic animate-pulse">NEW PLATFORM</span>
+                <i class="fas fa-link"></i>
+                <div>
+                    <p class="text-sm font-bold">CYBER LINK</p>
+                    <p class="text-[9px] text-gray-500 uppercase">Build Your Own Bio Link</p>
+                </div>
+            </a>
+
+            <a href="https://jendela-islam-4d61c.web.app" target="_blank" class="btn-cyber">
+                <i class="fas fa-mosque"></i>
+                <div>
+                    <p class="text-sm font-bold">JENDELA ISLAM</p>
+                    <p class="text-[9px] text-gray-500 uppercase">Jadwal Sholat & Adzan Otomatis</p>
+                </div>
+            </a>
+
+            <p class="text-[9px] font-bold text-gray-600 uppercase mt-8 mb-4 tracking-widest ml-2 italic">Connect With Me</p>
+
+            <a href="https://github.com/ikram-cyber" target="_blank" class="btn-cyber">
+                <i class="fab fa-github text-white"></i>
+                <p class="text-sm font-bold">GitHub Repository</p>
+            </a>
+
+            <a href="https://wa.me/628xxxxxxxx" target="_blank" class="btn-cyber">
+                <i class="fab fa-whatsapp"></i>
+                <p class="text-sm font-bold">Business WhatsApp</p>
+            </a>
+        </div>
+
+        <div class="mt-16 text-center opacity-40">
+            <p class="text-[8px] font-black tracking-[1em] uppercase">Built by Ikram Cyber © 2026</p>
         </div>
     </div>
-    <div class="copyright">© 2026 IKRAM-CYBER</div>
+
 </body>
 </html>
